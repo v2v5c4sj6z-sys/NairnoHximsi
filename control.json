@@ -1,0 +1,12 @@
+{
+  "owner": "NAIRNOHXIMSI",
+  "master_enabled": true,
+  "message": "NairnoHximsi license control",
+  "users": {
+    "naveed-co-shakargarh": {
+      "name": "Naveed Co Shakargarh",
+      "enabled": true,
+      "message": "Licensed for Naveed Co Shakargarh"
+    }
+  }
+}
